@@ -15,5 +15,5 @@ A list of Vanilla versions can be found by selecting "Version List", please note
 
 
 
-[ Spigot ]
+### Spigot
 Unlike Vanilla, a spigot server requires you to type in the version. You can do that by using the input box above the "Version List" box, after that simply hit "Go!". Be warned though, a Spigot server can take quite a while to get ready.
